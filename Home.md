@@ -23,6 +23,7 @@ To check your currently selected database, use the command
 # Issues to deal with: 
 1. To post pictures in users interface.
 2. The operation of the only friend list friend post visible.
+3. Show all friends in the friendslist. 
 
 #Test:
 Write Tests For Server Code: Run ng test to execute the unit tests. This unit test in front-end.
