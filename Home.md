@@ -17,7 +17,8 @@ Database Commands:(https://docs.mongodb.com/manual/reference/command/)
 We create a database with name <gatordb>, then use DATABASE statement would be as follows −
 >use gatordb
 switched to db gatordb
-To check your currently selected database, use the command db.If you want to check your databases list, use the command show dbs.
+To check your currently selected database, use the command
+ db. If you want to check your databases list, use the command show dbs.
 
 # Issues to deal with: 
 1. To post pictures in users interface.
