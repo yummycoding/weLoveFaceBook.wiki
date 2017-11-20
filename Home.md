@@ -7,7 +7,7 @@ The excellent social network using MEAN stack.
 # How to use it?
 Install the dependencies. Run the mongoDB first. Then start the server. Navigate to http://localhost:3000/.
 
-# How to maintenance?
+# How to maintain?
 To add a new program function, use _ng generate component component-name_ to generate a new component. Add the unit test part in the test folder.
 To get more help on the Angular CLI, use ng help or go check out the Angular CLI README.
 
