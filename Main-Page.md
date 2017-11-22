@@ -21,7 +21,7 @@
 
 #### Description
 
-Every user has the schema like the picture below. The friend field is used to store the friends of users. Fields like "emaileditable" and "passwordeditable" are used to update the information of users if necessary.
+Every user has the schema like the picture below. After registering a new user, password after hashing will be stored in the database. The friend field is used to store the friends of users. Fields like "emaileditable" and "passwordeditable" are used to update the information of users if necessary.
 
 #### User schema
 ```json
@@ -39,3 +39,8 @@ Every user has the schema like the picture below. The friend field is used to st
        ], 
        "__v" : 0 
 }
+```
+
+### Authenticate user
+
+During the process of authentication, we use json web token as middleware. When registering a new user or logging in, jwt will generate a random string and pass the string to the browser. Browser will keep this specific string for a period of time. For more information of jwt, you can click [here](https://jwt.io)
