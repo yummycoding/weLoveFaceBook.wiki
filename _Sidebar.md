@@ -2,7 +2,7 @@
   * [[Installation|Installation]]
   * [[Main Page|main-page]]
   * [[Post page|Post-page]]
-* [[File Structure|File-Structure]]
+* [[File Structure]]
   * [[Frontend|frontend]]
   * [[Backend|backend]]
 * Testing
