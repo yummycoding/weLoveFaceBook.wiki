@@ -2,7 +2,7 @@
   * [[Installation|Installation]]
   * [[Main Page|main-page]]
   * [[Post page|Post-page]]
-* [[File Structures|File-Structures]]
+* [[File Structure|File-Structure]]
   * [[Frontend|frontend]]
   * [[Backend|backend]]
 * Testing
@@ -10,5 +10,5 @@
   * [[Making Server side Tests|Making-Server-side-tests]]
   * [[Making End to End Tests|Making-End-to-End-tests]]
 * Documentation
-  * [[Frontend|frontend-end-documentation]]
+  * [[Frontend|front-end-documentation]]
   * [[RESTAPI Documentation|REST-API-Documentation]]
