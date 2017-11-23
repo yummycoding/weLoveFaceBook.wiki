@@ -10,6 +10,7 @@
 - [Like posts](#like-posts)
 - [Dislike posts](#dislike-posts)
 - [Comment](#comment)
+- [Response to errors](#response-to-errors)
 
 # API Documentation
 
@@ -312,6 +313,43 @@ If there is an error, see response to errors section.
 
 If success, a json message with `success: true` will be returned.
 
+## Response to errors
+
+### General error message
+
+|Fields|Type|
+|-------|-------|
+|success|boolean|
+|message|string|
+
+### All the possible returned messages
+
+|success|message|
+|-------|-------|
+|false|Post title is required|
+|false|Post body is required|
+|false|Post creator is required|
+|true|Post saved successfully|
+|false|No posts found|
+|false|No post id is provided|
+|false|Not a valid post id|
+|false|Post id was not found|
+|false|Unable to authenticate user|
+|false|You are not authorized to edit this blog post|
+|false|Please ensure the form is filled out properly|
+|true|Your post was updated successfully|
+|false|No id provided|
+|false|Invalid id|
+|true|Post deleted successfully|
+|false|Cannot find post using post id provided|
+|true|Add liked post|
+|false|You already disliked this post|
+|false|Could not authenticate user|
+|false|Post was not found|
+|false|No comment provided|
+|false|User not found|
+|true|Comment saved|
+
 
 
 
@@ -324,5 +362,4 @@ If success, a json message with `success: true` will be returned.
 
 
  
-
 
