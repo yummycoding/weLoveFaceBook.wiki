@@ -4,6 +4,8 @@
 
 We use mocha as testing framework of our project. For detail information about mocha, visit [here](https://mochajs.org). We use [superTest](https://www.npmjs.com/package/supertest) and [should](https://www.npmjs.com/package/should) as our assertion library.
 
+Test commands: `npm test`
+
 Here is an example of using mocha programmatically:
 
 ```javascript
