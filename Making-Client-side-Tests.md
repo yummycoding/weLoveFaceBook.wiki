@@ -44,3 +44,5 @@ describe('AuthguardGuard', () => {
   });
 });
 ```
+# Code Coverage
+Currently we have reached a code coverage of 80.1% on all statements, 60.75% on all branches, 80.95% on all functions and 77.12% on all lines, which will be improved as we continuously maintain and improve the code quality. 
