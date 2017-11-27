@@ -42,4 +42,5 @@ describe('AuthguardGuard', () => {
     user.setUserLoggedOut();
     expect(authguard.canActivate(next, state)).toBe(false);
   });
+});
 ```
