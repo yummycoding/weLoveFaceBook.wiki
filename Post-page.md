@@ -5,6 +5,7 @@
   - [Delete a post](#delete-a-post)
   - [Search posts](#search-posts)
   - [Add comments to a post](#add-comments-to-a-post)
+  - [Like a post](#like-a-post)
 
 # Functionality
 
@@ -55,4 +56,6 @@ User can search posts by inputting other users' username. All the posts made by 
 
 Below each post, you can add comments to other users' posts. The length of each comment should less then 300 characters.
 
+## Like a post
 
+User can like a post by clicking on the heart icon on the bottom of each post, and cancel the like by another click. It can also display how many people have liked this post and what their names are.
