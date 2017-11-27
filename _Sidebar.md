@@ -1,7 +1,10 @@
 * Getting Started Guides
   * [[Installation|Installation]]
   * [[Main Page|main-page]]
-  * [[Post page|Post-page]]
+  * [[Home Post page|Home-Post-page]]
+  * [[Self Post page|Self-Post-page]]
+  * [[Friend List page|Friend-List-page]]
+  * [[User Profile page|User-Profile-page]]
 * File Structure
   * [[Frontend|frontend]]
   * [[Backend|backend]]
