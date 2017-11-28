@@ -6,11 +6,16 @@
 
 ## Test commands
 To start e2e testing, mount our application first:
+
 `mongod`
+
 `ng build -w` under frontend folder
+
 `nodemon server.js` under backend folder
 
+
 then change your working directory to frontend folder and type in command line:
+
 `ng e2e --no-serve`
 
 Don't forget to add the --no-serve option, which stop the test from automatically mount the application again.
