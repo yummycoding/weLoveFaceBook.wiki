@@ -74,8 +74,12 @@ You can send your own posts under "home" tab. When you are there, click on "Make
 
 After you send your posts, your new post will be displayed under "home" tab, you can also see that under "My Post". (Click on the refresh button if not displayed). 
 
+![Alt Text](https://thumbs.gfycat.com/HorribleTastyHusky-size_restricted.gif)
+
 #### Delete Post
 You can delete your post under "My Post" tab, by just clicking on the bin icon attached to that post.
+
+![Alt Text](https://thumbs.gfycat.com/CommonBigAsp-size_restricted.gif)
 
 ## LikeAndComment
 
@@ -84,7 +88,11 @@ Under your "home" tab, you can see posts of your friends and yourself, feel free
 
 If you change your mind later on, click on the heart icon again, your "like" will be canceled
 
+![Alt Text](https://thumbs.gfycat.com/QuaintPositiveHornedviper-size_restricted.gif)
+
 #### Comment a post
 You can also add your comment under the post you want, by just click on the comment icon and enter your comments.
 
 If you want to delete your comment, you'll see "X" icon at the end of you comment, click on that next to comment you want to delete and there you go!
+
+![Alt Text](https://thumbs.gfycat.com/ShortIdealisticBream-size_restricted.gif)
