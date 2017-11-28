@@ -4,12 +4,12 @@ Gatorbook is a social network app developed by uf gators, which can support basi
 
 # Start your journey with Gatorbook!
 
-## Catogory
-### About Your Account
+### Catogory
+#### About Your Account
 - [Registration](#registration)
 - [Login](#login)
 - [Editprofile](#editprofile)
-### Go Posts!
+#### Go Posts!
 - [Addfriends](#addfriends)
 - [SendYourPost](#sendyourpost)
 - [LikeAndComment](#likeandcomment)
