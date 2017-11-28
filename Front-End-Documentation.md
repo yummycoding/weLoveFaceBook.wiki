@@ -17,9 +17,29 @@ Gatorbook is a social network app developed by uf gators, which can support basi
 
 ## Registration
 
+To register your account, first route to `localhost:3000`, then click on "Sign Up" button. You need to fill some of your basic information and then submit. If you input something wrong, you'll get notified at the top of the page, or if you register successfully, you'll automatically logged in to our app. 
+
+Fields in signup form that needs your notice:
+- Username: Has to be unique, which means you can not register with a username that has already been taken, and case sensitive.
+- Password: Must contains figure, uppercase letter, lowercase letter, and a special sign, and total length should be at least 9.
+- email: Has to be unique, one email address can only register once. 
+
+
 ## Login
 
+Route to `localhost:3000`, input your registered username and password, and sign in. After signing in, you'll see three tabs, 
+
+the first, "Home" tab displays all your friends and your's posts, 
+
+the second, "My Post" tab displays all your own posts
+
+the third, "Friends List" tab displays all your friends, you can search, add or delete your friends here.
+ 
 ## Editprofile
+
+If you want to change your email or password, you can route to profile page by clicking the person icon on top right of the page, then choose Profile.
+
+Click the Edit button next to the field you want to change, then input your new, then confirm your change. Your new email/password will be successfully updated!
 
 ## Addfriends
 
