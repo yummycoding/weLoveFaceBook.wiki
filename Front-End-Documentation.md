@@ -36,7 +36,7 @@ the second, "My Post" tab displays all your own posts
 
 the third, "Friends List" tab displays all your friends, you can search, add or delete your friends here.
  
-![Alt Text](https://thumbs.gfycat.com/CarefulBelatedIncatern-size_restricted.gif)
+![Alt Text](https://thumbs.gfycat.com/SilkyContentCow-size_restricted.gif)
 
 ## Editprofile
 
