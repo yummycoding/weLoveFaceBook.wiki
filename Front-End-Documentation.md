@@ -45,7 +45,16 @@ If you think your headshot is not cool enough, you can also route to profile pag
 
 ## Addfriends
 
+#### Add friends
+Head to "Friends List" page and click on "Add a new friend", in the dialog poped out, you can enter either username or email of the friend you plan to add (or both if you want :) ), and click on "send" button.
 
+Try refresh button, you your adding succeeds, you'll see your newly added friend displayed there, also at the same time, your friend will add you as a friend automatically. 
+
+#### Delete friends
+If you two are no longer friends any more, try to delete him under "Friend List" page, you'll see a "X" button next to his name, click on it and you'll delete this friend and in his friend list, it'll also delete you automatically.
+
+#### Search friends
+You may be tired to find a friend in friend list when you have many many friends, this search helps, simply you can type in the friend name you want to search, and click on search, you'll see all the matched results.
 
 ## SendYourPost
 
