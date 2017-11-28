@@ -36,6 +36,8 @@ the second, "My Post" tab displays all your own posts
 
 the third, "Friends List" tab displays all your friends, you can search, add or delete your friends here.
  
+![Alt Text](https://thumbs.gfycat.com/CarefulBelatedIncatern-size_restricted.gif)
+
 ## Editprofile
 
 If you want to change your email or password, you can route to profile page by clicking the person icon on top right of the page, then choose Profile.
