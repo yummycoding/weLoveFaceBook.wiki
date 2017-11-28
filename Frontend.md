@@ -2,10 +2,10 @@
 
 ```
 / frontend
-  / coverage                           #code coverage
-  / dist                               #distributable
-  / e2e                                #
-  / src                                #
+  / coverage                           # 
+  / dist                               # 
+  / e2e                                # 
+  / src                                # 
   / package.json                       #
 ```
 
