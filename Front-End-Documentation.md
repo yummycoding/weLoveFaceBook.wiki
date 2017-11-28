@@ -24,6 +24,7 @@ Fields in signup form that needs your notice:
 - Password: Must contains figure, uppercase letter, lowercase letter, and a special sign, and total length should be at least 9.
 - email: Has to be unique, one email address can only register once. 
 
+<a href="https://imgflip.com/gif/204xbf"><img src="https://i.imgflip.com/204xbf.gif" title="made at imgflip.com"/></a>
 
 ## Login
 
