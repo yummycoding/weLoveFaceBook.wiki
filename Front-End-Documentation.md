@@ -55,7 +55,7 @@ Head to "Friends List" page and click on "Add a new friend", in the dialog poped
 
 Try refresh button, you your adding succeeds, you'll see your newly added friend displayed there, also at the same time, your friend will add you as a friend automatically. 
 
-![Alt Text]()
+![Alt Text](https://thumbs.gfycat.com/PerfectUnacceptableAbalone-size_restricted.gif)
 
 #### Delete friends
 If you two are no longer friends any more, try to delete him under "Friend List" page, you'll see a "X" button next to his name, click on it and you'll delete this friend and in his friend list, it'll also delete you automatically.
