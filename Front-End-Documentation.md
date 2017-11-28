@@ -41,8 +41,30 @@ If you want to change your email or password, you can route to profile page by c
 
 Click the Edit button next to the field you want to change, then input your new, then confirm your change. Your new email/password will be successfully updated!
 
+If you think your headshot is not cool enough, you can also route to profile page, and then click on your headshot to update it to a new one!
+
 ## Addfriends
+
+
 
 ## SendYourPost
 
+#### Send Post
+You can send your own posts under "home" tab. When you are there, click on "Make Post" box, write down your discovery and hit "Post" to send it! You can also add photo to your post by clicking on the "Photo" button next to "Post". 
+
+After you send your posts, your new post will be displayed under "home" tab, you can also see that under "My Post". (Click on the refresh button if not displayed). 
+
+#### Delete Post
+You can delete your post under "My Post" tab, by just clicking on the bin icon attached to that post.
+
 ## LikeAndComment
+
+#### Like a post
+Under your "home" tab, you can see posts of your friends and yourself, feel free to like it by clicking on the heart icon.
+
+If you change your mind later on, click on the heart icon again, your "like" will be canceled
+
+#### Comment a post
+You can also add your comment under the post you want, by just click on the comment icon and enter your comments.
+
+If you want to delete your comment, you'll see "X" icon at the end of you comment, click on that next to comment you want to delete and there you go!
