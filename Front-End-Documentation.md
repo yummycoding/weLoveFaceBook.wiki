@@ -60,12 +60,12 @@ Try refresh button, you your adding succeeds, you'll see your newly added friend
 #### Delete friends
 If you two are no longer friends any more, try to delete him under "Friend List" page, you'll see a "X" button next to his name, click on it and you'll delete this friend and in his friend list, it'll also delete you automatically.
 
-![Alt Text]()
+![Alt Text](https://thumbs.gfycat.com/FearfulDisguisedAkitainu-size_restricted.gif)
 
 #### Search friends
 You may be tired to find a friend in friend list when you have many many friends, this search helps, simply you can type in the friend name you want to search, and click on search, you'll see all the matched results.
 
-![Alt Text]()
+![Alt Text](https://thumbs.gfycat.com/NastyHeartyArawana-size_restricted.gif)
 
 ## SendYourPost
 
