@@ -24,7 +24,7 @@ Fields in signup form that needs your notice:
 - Password: Must contains figure, uppercase letter, lowercase letter, and a special sign, and total length should be at least 9.
 - email: Has to be unique, one email address can only register once. 
 
-![Alt Text](https://media.giphy.com/media/xT1R9ykiHXcJ8wFXS8/giphy.gif)
+![Alt Text](https://thumbs.gfycat.com/IllfatedJoyousBichonfrise-size_restricted.gif)
 
 ## Login
 
