@@ -46,6 +46,8 @@ Click the Edit button next to the field you want to change, then input your new,
 
 If you think your headshot is not cool enough, you can also route to profile page, and then click on your headshot to update it to a new one!
 
+![Alt Text](https://thumbs.gfycat.com/EveryUnacceptableFlyingfox-size_restricted.gif)
+
 ## Addfriends
 
 #### Add friends
@@ -53,11 +55,17 @@ Head to "Friends List" page and click on "Add a new friend", in the dialog poped
 
 Try refresh button, you your adding succeeds, you'll see your newly added friend displayed there, also at the same time, your friend will add you as a friend automatically. 
 
+![Alt Text]()
+
 #### Delete friends
 If you two are no longer friends any more, try to delete him under "Friend List" page, you'll see a "X" button next to his name, click on it and you'll delete this friend and in his friend list, it'll also delete you automatically.
 
+![Alt Text]()
+
 #### Search friends
 You may be tired to find a friend in friend list when you have many many friends, this search helps, simply you can type in the friend name you want to search, and click on search, you'll see all the matched results.
+
+![Alt Text]()
 
 ## SendYourPost
 
