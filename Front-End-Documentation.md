@@ -30,6 +30,8 @@ Fields in signup form that needs your notice:
 
 Route to `localhost:3000`, input your registered username and password, and sign in. After signing in, you'll see three tabs, 
 
+![Alt Text](https://thumbs.gfycat.com/GoodDimwittedDogfish-size_restricted.gif)
+
 the first, "Home" tab displays all your friends and your's posts, 
 
 the second, "My Post" tab displays all your own posts
