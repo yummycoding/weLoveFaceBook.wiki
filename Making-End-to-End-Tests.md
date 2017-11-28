@@ -1,4 +1,4 @@
-## What do e2e test cover?
+## What does e2e test cover?
 Currently, it covers registration, editing user profile and post-related functions (send post, like and comment)
 
 ## How to start
