@@ -86,7 +86,7 @@ You can delete your post under "My Post" tab, by just clicking on the bin icon a
 ## LikeAndComment
 
 #### Like a post
-Under your "home" tab, you can see posts of your friends and yourself, feel free to like it by clicking on the heart icon.
+Under your "home" tab, you can see posts of your friends and yourself, feel free to like it by clicking on the heart icon. The number of likes will be displayed on the right of the heart icon and the name of the people that like the post will be displayed under the heart icon.
 
 If you change your mind later on, click on the heart icon again, your "like" will be canceled
 
